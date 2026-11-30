@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KampusCare</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_list">Daftar</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="home_desc">Catat dan kelola temuan fasilitas kampus seperti lampu padam, kursi rusak, atau jaringan bermasalah. Semua data tersimpan di perangkat Anda.</string>
+    <string name="home_count_label">catatan tersimpan di perangkat</string>
+    <string name="btn_add">Tambah Catatan</string>
+    <string name="list_empty_title">Belum ada catatan</string>
+    <string name="list_empty_hint">Temukan masalah fasilitas? Catat sekarang agar mudah ditemukan kembali.</string>
+    <string name="btn_first">Buat Catatan Pertama</string>
+    <string name="title_detail">Rincian Catatan</string>
+    <string name="detail_saved">Tersimpan di perangkat</string>
+    <string name="btn_edit">Ubah Catatan</string>
+    <string name="btn_delete">Hapus Catatan</string>
+    <string name="fmt_lokasi">Lokasi: %1$s</string>
+    <string name="fmt_waktu">Dibuat: %1$s</string>
+    <string name="dialog_delete_title">Hapus catatan?</string>
+    <string name="dialog_delete_msg">Catatan akan dihapus permanen dari perangkat.</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+    <string name="title_add">Tambah Catatan</string>
+    <string name="title_edit">Ubah Catatan</string>
+    <string name="hint_judul">Judul *</string>
+    <string name="helper_judul">Wajib, 5–100 karakter</string>
+    <string name="label_kategori">Kategori *</string>
+    <string name="hint_kategori">Pilih kategori</string>
+    <string name="hint_lokasi">Lokasi *</string>
+    <string name="helper_lokasi">Wajib, 3–80 karakter</string>
+    <string name="hint_deskripsi">Deskripsi *</string>
+    <string name="helper_deskripsi">Wajib, 20–500 karakter</string>
+    <string name="btn_save">Simpan ke Perangkat</string>
+    <string name="msg_saved">Catatan berhasil disimpan di perangkat</string>
+    <string name="msg_deleted">Catatan dihapus</string>
+    <string name="msg_not_found">Catatan tidak ditemukan</string>
+    <string name="msg_failed">Gagal menyimpan: %1$s</string>
+    <string name="sort_title">Urutan daftar</string>
+    <string name="sort_newest">Terbaru lebih dulu</string>
+    <string name="sort_oldest">Terlama lebih dulu</string>
+    <string name="dev_title">Identitas pengembang</string>
+    <string name="dev_name">Nama: NUR AZIZA</string>
+    <string name="dev_nim">NIM: 240104040192</string>
+    <string name="dev_class">Kelas: TI24B</string>
+    <string name="debug_missing">Uji ID tidak ditemukan (debug)</string>
+</resources>

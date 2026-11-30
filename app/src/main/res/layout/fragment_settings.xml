@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/sort_title" android:textColor="@color/navy"
+            android:textSize="18sp" android:textStyle="bold" />
+        <RadioGroup android:id="@+id/rgSort" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="8dp">
+            <RadioButton android:id="@+id/rbNewest" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:minHeight="48dp"
+                android:text="@string/sort_newest" android:textColor="@color/navy" android:textSize="16sp" />
+            <RadioButton android:id="@+id/rbOldest" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:minHeight="48dp"
+                android:text="@string/sort_oldest" android:textColor="@color/navy" android:textSize="16sp" />
+        </RadioGroup>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="28dp" android:text="@string/dev_title"
+            android:textColor="@color/navy" android:textSize="18sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="@string/dev_name" android:textColor="@color/navy" android:textSize="16sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/dev_nim" android:textColor="@color/navy" android:textSize="16sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/dev_class" android:textColor="@color/navy" android:textSize="16sp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnDebugMissing"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="28dp" android:minHeight="48dp"
+            android:text="@string/debug_missing" android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>
